@@ -1,3 +1,5 @@
+
+
 .lightZone{
     background-color: rgb(219, 224, 244);
     color:rgb(70, 67, 62) ;
@@ -27,7 +29,7 @@
 }
 @font-face{
     font-family: 'sansation';
-    src: url('fonts/sansation/Sansation_Regular.ttf') format('truetype');
+    src: url('assets/fonts/sansation/Sansation_Bold.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
