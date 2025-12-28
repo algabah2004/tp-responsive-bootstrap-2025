@@ -9,7 +9,7 @@ import { Formation } from "./formation/formation";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Entete, Contact, Competence, Langues, Experience, Formation],
+  imports: [Entete, Contact, Competence, Langues, Experience, Formation],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

@@ -1,0 +1,64 @@
+
+$primary: #46433E;   
+$secondary: #DBE0F4; 
+
+@use "bootstrap/scss/bootstrap" with (
+  $primary: #46433E  ,
+$secondary: #DBE0F4
+);
+
+
+
+
+
+@font-face {
+    font-family: 'sansation';
+    src: url('./assets/fonts/sansation/Sansation_Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+.bg-secondary h1 {
+    border-bottom: 3px solid $primary; 
+    font-size: 38px;
+    
+}
+
+
+.bg-primary h1 {
+    border-bottom: 3px solid $secondary;  
+    font-size: 38px;
+    color: $secondary; 
+}
+
+
+.bg-secondary section section h1 {
+    border: none;
+    font-size: 20px;
+}
+
+span {
+    font-size: 38px;
+    font-family: 'sansation';
+    color:$primary;
+}
+
+
+@media (min-width: 576px) and (max-width: 992px) {
+    header section h1 {
+        text-align: center;
+    }
+}
+
+@media (min-width: 573px) and (max-width: 767px) {
+    .bg-primary section h1 {
+        font-size: 25px;
+    }
+}
+
+
+.container-custom { 
+    border: solid $primary 2px;
+}
